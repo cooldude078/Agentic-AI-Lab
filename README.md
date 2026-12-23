@@ -87,6 +87,7 @@ I bring enthusiasm for continuous learning, a willingness to improve through fee
 | [`7_quadratic_workflow.ipynb`](7_quadratic_workflow.ipynb) | Quadratic equation workflow | Conditional workflow routing |
 | [`8_review_reply_workflow.ipynb`](8_review_reply_workflow.ipynb) | Customer review responder | Sentiment and issue classification, conditional responses |
 | [`9_X_post_Generator.ipynb`](9_X_post_Generator.ipynb) | Social post generator | Iterative generation and refinement |
+| [`10_basic_chatbot.ipynb`](10_basic_chatbot.ipynb) | Basic chatbot using LangGraph | Conversation state, message history, chat nodes, and graph execution |
 
 ## Running the Project
 
@@ -163,6 +164,7 @@ The repository will continue to grow. Areas I plan to learn and add next include
 ├── 7_quadratic_workflow.ipynb
 ├── 8_review_reply_workflow.ipynb
 ├── 9_X_post_Generator.ipynb
+├── 10_basic_chatbot.ipynb
 ├── pyproject.toml
 ├── uv.lock
 └── src/
