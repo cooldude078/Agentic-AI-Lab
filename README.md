@@ -63,6 +63,9 @@ I bring enthusiasm for continuous learning, a willingness to improve through fee
 - Compiling and invoking graphs
 - Using conditional routing
 - Building workflows that repeat until a desired result is reached
+- Using an `InMemorySaver` checkpointer to persist graph state
+- Organizing conversations and workflow runs with thread-specific `thread_id` values
+- Inspecting the current state and state history of a workflow
 
 ### LLM and Output Design
 
@@ -88,6 +91,20 @@ I bring enthusiasm for continuous learning, a willingness to improve through fee
 | [`8_review_reply_workflow.ipynb`](8_review_reply_workflow.ipynb) | Customer review responder | Sentiment and issue classification, conditional responses |
 | [`9_X_post_Generator.ipynb`](9_X_post_Generator.ipynb) | Social post generator | Iterative generation and refinement |
 | [`10_basic_chatbot.ipynb`](10_basic_chatbot.ipynb) | Basic chatbot using LangGraph | Conversation state, message history, chat nodes, and graph execution |
+| [`11_persisitance.ipynb`](11_persisitance.ipynb) | LangGraph persistence | In-memory checkpointers, thread IDs, current state, and state history |
+
+## Today's Implementation - December 24, 2026
+
+The latest notebook, [`11_persisitance.ipynb`](11_persisitance.ipynb), demonstrates how to preserve and inspect LangGraph workflow state:
+
+- Defines a typed joke workflow state containing `topic`, `joke`, and `explain`
+- Uses separate nodes to generate a joke and explain it
+- Compiles the graph with `InMemorySaver`
+- Uses `configurable.thread_id` to keep independent state for each workflow thread
+- Invokes multiple conversations under separate thread IDs
+- Checks the active state with `get_state()` and reviews previous transitions with `get_state_history()`
+
+This adds the first persistence example to the repository and shows the difference between a stateless graph run and a stateful workflow that can resume or be inspected by thread.
 
 ## Running the Project
 
@@ -165,6 +182,7 @@ The repository will continue to grow. Areas I plan to learn and add next include
 ├── 8_review_reply_workflow.ipynb
 ├── 9_X_post_Generator.ipynb
 ├── 10_basic_chatbot.ipynb
+├── 11_persisitance.ipynb
 ├── pyproject.toml
 ├── uv.lock
 └── src/
